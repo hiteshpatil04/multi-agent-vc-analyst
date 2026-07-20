@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.env
+node_modules/
+dist/
+chroma_data/
+uploads/
+generated_reports/
+.DS_Store
